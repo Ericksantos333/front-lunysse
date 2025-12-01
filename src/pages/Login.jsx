@@ -1,8 +1,8 @@
-// Importações necessárias
+// Importações 
 import { useState } from 'react'; // Hook do React para gerenciar estado local (email/senha, loading, etc.)
 import { Link, useNavigate } from 'react-router-dom'; // Link para navegação declarativa e useNavigate para navegação programática
 import { useAuth } from '../context/AuthContext'; // Contexto de autenticação (fornece login e dados do usuário)
-import { mockApi } from '../services/mockApi'; // API simulada para validar login
+
 import { Button } from '../components/Button'; // Componente de botão reutilizável
 import { Input } from '../components/Input'; // Componente de input reutilizável
 import { Card } from '../components/Card'; // Componente de card que organiza o layout
